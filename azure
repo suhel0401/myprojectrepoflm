@@ -1,0 +1,38 @@
+or data on AWS, you can pull from free public datasets, buy or license third-party feeds, or store and query your own data across AWS's lakehouse, warehouse, and AI services.
+
+Where to Get Data
+
+• Free public datasets: Use Open Data on AWS (and browse the Registry of Open Data on AWS) for cloud-hosted datasets—such as Common Crawl, Sentinel-2, Landsat, Digital Earth Africa, and genomics collections—where storage/sharing burdens are covered and you mainly pay for compute.
+• Third-party & commercial feeds: Subscribe to licensed datasets in AWS Data Exchange for external feeds delivered into S3 or Glue/Lake Formation workflows.
+• Sample data for dashboards: Check the AWS Quick sample data docs for built-in business, sales, HR, and marketing datasets.
+
+Core AWS Data Services
+
+• Storage & data lakes: Amazon S3 (plus AWS Lake Formation for governance and Amazon S3 Tables / Iceberg support).
+• Ingestion & ETL: AWS Glue (connectors, jobs, and Data Catalog with lineage), Database Migration Service (DMS), Amazon AppFlow, AWS DataSync, Amazon Kinesis Data Streams, and Amazon MSK.
+• Querying & warehousing: Amazon Athena (serverless SQL, including DuckDB-powered previews and federated queries), Amazon Redshift (BI/warehousing), and Amazon EMR (Spark/big data processing).
+• Search, vectors & unified AI: Amazon OpenSearch Service (including serverless and vector search), Amazon SageMaker (unified analytics and ML/AI), and Amazon Bedrock.
+To tailor the next steps, pick what fits best:
+
+What are you mainly trying to do with data on AWS?
+
+Find public or sample datasets
+Design a data lake or warehouse
+Build ETL or streaming pipelines
+Prepare data for AI or agents
+
+What is your primary data format or source?
+
+SQL tables or CSV/Parquet
+Logs or streaming events
+Geospatial or imagery
+Documents or embeddings
+Narrow down AWS data help
+AI can make mistakes, so double-check responses 
++9
+Sponsored
+If you're looking to migrate your databases to support cloud workflows, you can explore database migration options with AWS.
+Amazon Web Services
+AWS Database Migration - Database Migration
+On-Premises Databases Weren't Built for AI. Move to Amazon RDS for Agentic Workloads.
+                   
